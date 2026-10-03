@@ -1,0 +1,29 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.samaanmohammed-art/leadharbor-mcp",
+  "description": "Email verify (MX), website contacts, LinkedIn jobs, YouTube data via RapidAPI. Bring your own key.",
+  "repository": {
+    "url": "https://github.com/samaanmohammed-art/leadharbor-mcp",
+    "source": "github"
+  },
+  "version": "0.1.1",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "leadharbor-mcp",
+      "version": "0.1.1",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "description": "Your RapidAPI key, subscribed to the LeadHarbor listings (rapidapi.com/samaanmohammed). RapidAPI handles billing.",
+          "isRequired": true,
+          "format": "string",
+          "isSecret": true,
+          "name": "RAPIDAPI_KEY"
+        }
+      ]
+    }
+  ]
+}

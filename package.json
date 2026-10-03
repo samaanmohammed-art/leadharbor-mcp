@@ -1,6 +1,7 @@
 {
   "name": "leadharbor-mcp",
-  "version": "0.1.0",
+  "version": "0.1.1",
+  "mcpName": "io.github.samaanmohammed-art/leadharbor-mcp",
   "description": "MCP server for the LeadHarbor APIs on RapidAPI: email verify (MX), website contact extractor, LinkedIn jobs search, YouTube data. Bring your own RapidAPI key.",
   "type": "module",
   "main": "index.js",
