@@ -1,17 +1,17 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.samaanmohammed-art/leadharbor-mcp",
-  "description": "Email verify (MX), website contacts, LinkedIn jobs, YouTube data via RapidAPI. Bring your own key.",
+  "description": "Arabic/English chart, OG and KPI images, domain intelligence, email verify, contacts, LinkedIn jobs, YouTube via RapidAPI. Bring your own key.",
   "repository": {
     "url": "https://github.com/samaanmohammed-art/leadharbor-mcp",
     "source": "github"
   },
-  "version": "0.1.1",
+  "version": "0.2.0",
   "packages": [
     {
       "registryType": "npm",
       "identifier": "leadharbor-mcp",
-      "version": "0.1.1",
+      "version": "0.2.0",
       "transport": {
         "type": "stdio"
       },
