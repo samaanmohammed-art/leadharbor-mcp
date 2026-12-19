@@ -3,6 +3,10 @@
   "version": "0.2.0",
   "mcpName": "io.github.samaanmohammed-art/leadharbor-mcp",
   "description": "MCP server for the LeadHarbor APIs on RapidAPI: Arabic/English chart, OG and KPI report-card images, domain intelligence and trust checks, email verify (MX), website contacts, LinkedIn jobs, YouTube data. Bring your own RapidAPI key.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/samaanmohammed-art/leadharbor-mcp.git"
+  },
   "type": "module",
   "main": "index.js",
   "bin": {
